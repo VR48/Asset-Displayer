@@ -6,9 +6,10 @@ import {catalogVersions,buildHandoff,importHandoff,sanitizeDecisions} from './ha
 const sets=JSON.parse(await readFile(new URL('./data.json',import.meta.url))).sets;
 const catalog=JSON.parse(await readFile(new URL('./comparisons.json',import.meta.url)));
 test('only verified character/action/bearing/phase targets expose a comparison',()=>{
- assert.deepEqual(sets.filter(s=>baselineFor(s,catalog)).map(s=>s.number),[1,2,10,11,12,13,30,32,33]);
- assert.equal(sets[12].replacement.slot,'mica/walk:down');assert.equal(sets[11].replacement.slot,'mica/attack:up');
- assert.equal(sets[10].replacement.phase,'recovery');assert.equal(sets[29].replacement.slot,'vale/walk:right');
+ assert.deepEqual(sets.filter(s=>baselineFor(s,catalog)).map(s=>s.number),[2,10,11,12,13,30,32,33]);
+ const byNumber=n=>sets.find(s=>s.number===n);
+ assert.equal(byNumber(13).replacement.slot,'mica/walk:down');assert.equal(byNumber(12).replacement.slot,'mica/attack:up');
+ assert.equal(byNumber(11).replacement.phase,'recovery');assert.equal(byNumber(30).replacement.slot,'vale/walk:right');
  assert.equal(baselineFor({...sets[0],replacement:{...sets[0].replacement,baselineFingerprint:'changed'}},catalog),null);
  for(const s of sets.filter(s=>s.usage.status==='new-feature'))assert.equal(s.replacement,undefined);
 });

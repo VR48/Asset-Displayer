@@ -1,14 +1,14 @@
-import {pendingRedoNotes} from './redo-slots.mjs?v=1.88.0';
-import {previewAnchor,drawAnchor} from './anchor.mjs?v=1.88.0';
+import {pendingRedoNotes} from './redo-slots.mjs?v=1.89.0';
+import {previewAnchor,drawAnchor} from './anchor.mjs?v=1.89.0';
 
-import {FILE_NAME,catalogVersions,buildHandoff,sourceIdentity} from './handoff.mjs?v=1.88.0';
-import {frameAt,baselineFor,comparisonBounds} from './comparison.mjs?v=1.88.0';
-import {STORAGE_KEY,LEGACY_STORAGE_KEY,validateReviewState,loadReviewSession} from './review-state.mjs?v=1.88.0';
-import {reviewNavigation,initialReviewCandidate,restoreReviewIteration} from './review-navigation.mjs?v=1.88.0';
-import {midjourneySourceLink} from './source-link.mjs?v=1.88.0';
+import {FILE_NAME,catalogVersions,buildHandoff,sourceIdentity} from './handoff.mjs?v=1.89.0';
+import {frameAt,baselineFor,comparisonBounds} from './comparison.mjs?v=1.89.0';
+import {STORAGE_KEY,LEGACY_STORAGE_KEY,validateReviewState,loadReviewSession} from './review-state.mjs?v=1.89.0';
+import {reviewNavigation,initialReviewCandidate,restoreReviewIteration} from './review-navigation.mjs?v=1.89.0';
+import {midjourneySourceLink} from './source-link.mjs?v=1.89.0';
 const $=id=>document.getElementById(id), data=await(await fetch('./data.json',{cache:'no-cache'})).json();
 const comparisons=await(await fetch('./comparisons.json',{cache:'no-cache'})).json();
-const APP_VERSION='1.88.0';$('ad-version').textContent='v'+APP_VERSION;
+const APP_VERSION='1.89.0';$('ad-version').textContent='v'+APP_VERSION;
 const versions=await catalogVersions(data.sets);
 let published;
 try{const response=await fetch('./review-state.json',{cache:'no-cache'});if(!response.ok)throw Error('Saved status request failed.');published=validateReviewState(await response.json());}
@@ -140,7 +140,15 @@ function seek(i){playing=false;$('play').textContent='Play';i=Math.max(0,Math.mi
 $('previous').onclick=()=>seek(frame-1);$('next').onclick=()=>seek(frame+1);$('scrub').oninput=()=>seek(Number($('scrub').value));
 $('pivot').onchange=()=>{draw(frame);drawOriginal(true);};$('background').onchange=()=>{for(const id of ['stage','original-stage'])$(id).className='stage '+$('background').value;};
 $('export').onclick=()=>{const blob=new Blob([JSON.stringify(snapshot(),null,2)+'\n'],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=FILE_NAME;a.click();handoffStatus('Download requested. Attach '+FILE_NAME+' in chat when it finishes.');setTimeout(()=>URL.revokeObjectURL(a.href),1000);};
-function tick(now){const delta=now-last;last=now;if(current&&playing){elapsed+=delta*Number($('speed').value);const duration=comparing?Math.max(current.duration_verified_ms,baseline.duration_verified_ms):current.duration_verified_ms;if(!$('loop').checked&&elapsed>=duration){elapsed=duration-.001;playing=false;$('play').textContent='Play';}position=$('loop').checked?elapsed%current.duration_verified_ms:Math.min(elapsed,current.duration_verified_ms-.001);const index=frameAt(current.durations,position,false);if(index!==frame)draw(index);drawOriginal();for(let j=1;j<=3;j++)image((index+j)%current.frames.length).catch(()=>{});}paintNativeAnchor();requestAnimationFrame(tick);}
+function updateNativeFrameCounter() {
+ if(current?.review_mode!=='native-video')return;
+ const seconds=$('native-video').currentTime;
+ const count=current.native_frame_count;
+ const index=Math.min(count,1+Math.floor(seconds*1000*count/current.duration_verified_ms));
+ const label=`Frame ${index} / ${count} · ${seconds.toFixed(2)}s`;
+ if($('time').textContent!==label)$('time').textContent=label;
+}
+function tick(now){updateNativeFrameCounter();const delta=now-last;last=now;if(current&&playing){elapsed+=delta*Number($('speed').value);const duration=comparing?Math.max(current.duration_verified_ms,baseline.duration_verified_ms):current.duration_verified_ms;if(!$('loop').checked&&elapsed>=duration){elapsed=duration-.001;playing=false;$('play').textContent='Play';}position=$('loop').checked?elapsed%current.duration_verified_ms:Math.min(elapsed,current.duration_verified_ms-.001);const index=frameAt(current.durations,position,false);if(index!==frame)draw(index);drawOriginal();for(let j=1;j<=3;j++)image((index+j)%current.frames.length).catch(()=>{});}paintNativeAnchor();requestAnimationFrame(tick);}
 const initial=initialReviewCandidate(data.sets,decisions,new Set(session.reviewIteration.touched));
 if(initial)select(initial);
 else{list();$('title').textContent=(data.redo_slots??[]).some(s=>!s.currentAssetId)?'Awaiting replacements':'No candidates';for(const id of ['play','previous','next','scrub','speed','loop','pivot','decision','notes'])$(id).disabled=true;$('compare').hidden=true;}

@@ -1,84 +1,79 @@
 {
   "schema": "asset-displayer-review-state-v1",
-  "revision": 36,
+  "revision": 38,
   "decisions": {
-    "rook-sprint-loop-A": {
-      "decision": "undecided",
-      "sourceKey": "cd8a36d1-415c-4b8e-b072-ddfb49587734",
-      "assetFingerprint": "49771de307a753b39a0f24f0615eb4b7ecd87629449be60cc2d64bf44ed9b20a"
-    },
     "kest-repaired-firing": {
-      "decision": "undecided",
+      "decision": "hold",
       "sourceKey": "510e79ad-f881-4ee6-8145-7839b087606e",
       "assetFingerprint": "e49b21f5d2b3c122de1d1aaf4776870a51ddea39020701f0b26ee8591377d841"
     },
     "chaser-recovery-final": {
-      "decision": "undecided",
+      "decision": "keep",
       "sourceKey": "dafa55f5-354b-445e-be5a-1e0c8b88c7a0",
       "assetFingerprint": "3260c67ded51e182b28d88c35a7545fadba97d78a30f9a706bd4644467b521f5"
     },
     "chaser-stun-final": {
-      "decision": "undecided",
+      "decision": "keep",
       "sourceKey": "dafa55f5-354b-445e-be5a-1e0c8b88c7a0",
       "assetFingerprint": "508eb7e29b7173b191a9a0f106afd0cafeb03f738beba8877c68694630af9670"
     },
     "heavy-gesture-final": {
-      "decision": "undecided",
+      "decision": "keep",
       "sourceKey": "0fd72962-7654-4843-a460-ef2dc18bad96",
       "assetFingerprint": "9db770bba01adc0dece3bbf83a06d8b398b4dee75ad6cd12bf0adb5512de229a"
     },
     "heavy-stun-KO-final": {
-      "decision": "undecided",
+      "decision": "keep",
       "sourceKey": "d632e10d-c800-403e-bac7-fe75772404be",
       "assetFingerprint": "f110b6e5fcc9f73aecfc89bc2a3f638e4e00bb20436092f288060ec19a96d2ed"
     },
     "mica-crouch-full-final": {
-      "decision": "undecided",
+      "decision": "keep",
       "sourceKey": "9c128501-03d9-4850-8b48-fa7e8b264ee8",
       "assetFingerprint": "2bd50427bd68387ca08a9f91db2468229a7036565fd0be8a79c256d3c9d3378b"
     },
     "mica-crouch-lower-final": {
-      "decision": "undecided",
+      "decision": "keep",
       "sourceKey": "9c128501-03d9-4850-8b48-fa7e8b264ee8",
       "assetFingerprint": "4413329da1b25b877927359f3a8dc5e4eaf84d3210c8c80226f0bd86a99d0915"
     },
     "mica-crouch-rise-final": {
-      "decision": "undecided",
+      "decision": "keep",
       "sourceKey": "9c128501-03d9-4850-8b48-fa7e8b264ee8",
       "assetFingerprint": "24c3d2f08cf38bfd6ce05e500279975613f28439eddd58b2c8377a8809eeb27b"
     },
     "mica-ready-lift-final": {
-      "decision": "undecided",
+      "decision": "keep",
       "sourceKey": "d63f06be-6304-43bf-9716-e13b757e926a",
       "assetFingerprint": "63f2486dea40f3e585ceda8abd7b16a10c7d33c3d1bf8af9f3e12633ca22b6c6"
     },
     "mica-ready-lower-final": {
-      "decision": "undecided",
+      "decision": "keep",
       "sourceKey": "d63f06be-6304-43bf-9716-e13b757e926a",
       "assetFingerprint": "fa02262cbd35c78ff59c435ceb3f6df80dccb35c44470052cf937c6de56da3d9"
     },
     "mica-shooting-final": {
-      "decision": "undecided",
+      "decision": "hold",
       "sourceKey": "d63f06be-6304-43bf-9716-e13b757e926a",
       "assetFingerprint": "e206f6384229a53f13e1976b5b8a0fcb9f005466dd417bef162ecb9515dec836"
     },
     "mica-walk-down-right-final": {
-      "decision": "undecided",
+      "decision": "keep",
       "sourceKey": "b79df556-267e-48b8-8ddc-371610b3ed05",
       "assetFingerprint": "37c0dfdd9a910f0d397e4302155c179c4670699bd642a9d788c911d84427d8b6"
     },
     "runner-recovery-final": {
-      "decision": "undecided",
+      "decision": "keep",
       "sourceKey": "c71afc73-5fd8-463c-9b42-e3d9c01f1a46",
       "assetFingerprint": "d8da1f40ef8714e1d752c696ebf8646214ac97b5a3eea7f47a88710152c1d219"
     },
     "runner-stun-final": {
-      "decision": "undecided",
+      "decision": "keep",
       "sourceKey": "c71afc73-5fd8-463c-9b42-e3d9c01f1a46",
       "assetFingerprint": "546ad26d02b4e7105847bde50c9a4cf6a46e44f90cc4b21b0e2dc045f656dcfd"
     },
     "chaser-approved-bite-footlock-final": {
-      "decision": "undecided",
+      "decision": "keep",
       "sourceKey": "c0da8c18-4f32-47e4-a92e-a1669df5d56f",
       "assetFingerprint": "c21ff8e20525041fba3e3835714b104668c1702baf9cdf5a98f4642467358666"
     },
@@ -88,82 +83,77 @@
       "assetFingerprint": "3149315b7f30c41488b91e3fadd4d9d9f842d5cf655db1215606be515c163cb9"
     },
     "chaser-owner-selected-full-attack-final": {
-      "decision": "undecided",
+      "decision": "keep",
       "sourceKey": "7b9862fd-2f8a-4ae3-b4bd-22ed6971131e",
       "assetFingerprint": "46dcc1716ce1f1b5c3ba783aa7b427eed7f2926a4ba27add28bd0371e5769d32"
     },
     "heavy-cc273814-idle-full-as-is-final": {
-      "decision": "undecided",
+      "decision": "keep",
       "sourceKey": "cc273814-3e6c-4877-b355-ae6e4d6051be",
       "assetFingerprint": "fdfe60243f4b7c006ccda169e587a24c215bcf955df365f2f40649d452d99788"
     },
-    "heavy-old-choppy-walk-full-source-final": {
-      "decision": "undecided",
-      "sourceKey": "4f6c8f79-dbd8-4ae0-968a-78ba1e2e957b",
-      "assetFingerprint": "fc732053b12f9584b68abeacaef35c28851be2022acada99eac0f4b3d77156f2"
-    },
     "heavy-perfect-walk-as-is-final": {
-      "decision": "undecided",
+      "decision": "keep",
       "sourceKey": "2c2e5743-0e29-45e9-8990-943ce3fbc9dd",
       "assetFingerprint": "250ac6886dfbd85564be1eeaa872a5be518e700cb48ad737ebeaccb4728070ac"
     },
     "mica-sneak-down-right-as-is-final": {
-      "decision": "undecided",
+      "decision": "keep",
       "sourceKey": "7666762b-e4f9-46e8-823d-93728ad658ec",
       "assetFingerprint": "b7ed7ec4f91c2cfd1380fe580641598015ef20c99a93cc105d9124b474bf1a39"
     },
     "mica-sneak-top-right-001-061-final": {
-      "decision": "undecided",
+      "decision": "keep",
       "sourceKey": "2723499f-b537-4867-a0d8-3a5717380be9",
       "assetFingerprint": "c87b8717fe953dd40208185bfeec7083e63361319f585b80b86f7df334927314"
     },
     "mica-sneak-top-right-full-final": {
-      "decision": "undecided",
+      "decision": "keep",
       "sourceKey": "2723499f-b537-4867-a0d8-3a5717380be9",
       "assetFingerprint": "a4e070a79357999e1ecac163262a8fbda4f9ce4616c6b3395784e5bb855fb6e8"
     },
     "rook-original-sneak-step-stop-full-final": {
-      "decision": "undecided",
+      "decision": "hold",
       "sourceKey": "78044d6e-c4cf-4d69-ab4a-ab524052e32e",
       "assetFingerprint": "df86c0b8144314c2583b6f7929e6022b26915210666bce0ed9ca75acafdfc5c5"
     },
     "rook-sneak-left-frame01-full-final": {
-      "decision": "undecided",
+      "decision": "keep",
       "sourceKey": "6435d492-a2f4-43d4-811f-6afae053dc56",
       "assetFingerprint": "e7123da9c619608490c0fecc5abc679a8973fb6f044236c6d51644c4b2fb451e"
     },
     "rook-sneak-left-projectpose-full-final": {
-      "decision": "undecided",
+      "decision": "keep",
       "sourceKey": "af6e5ac4-3ff4-4be8-bb2d-37a47b8cc118",
       "assetFingerprint": "5972c13236089d9cb796eaaea03fd819c40903ace5149c1b51e0aecdc1432dca"
     },
     "rook-sneak-top-right-full-reversed-final": {
-      "decision": "undecided",
+      "decision": "hold",
       "sourceKey": "78044d6e-c4cf-4d69-ab4a-ab524052e32e",
       "assetFingerprint": "79bcbf20be48ce29f1313203913934626185bab876222301106c4acd7809506b"
     },
     "runner-approved-idle-pingpong-final": {
-      "decision": "undecided",
+      "decision": "keep",
       "sourceKey": "651ea5df-ff8b-4cb1-8c72-42bab94aa561",
       "assetFingerprint": "a4c5eeab2e66f2ce0355059c189fa4a05f7a6e5ba3f8e69e74505799c2b78f82"
     },
     "vale-walk-right-056-091-loop-final": {
-      "decision": "undecided",
+      "decision": "keep",
       "sourceKey": "869678cc-e4fd-4587-9001-8d90ecfb82df",
       "assetFingerprint": "dcbd1b579d84f0f1657d017cff4d2d0412c5cf64950bcd79a68bd71b25f12a35"
     },
     "vale-walk-right-092-122-stop-final": {
-      "decision": "undecided",
+      "decision": "keep",
       "sourceKey": "869678cc-e4fd-4587-9001-8d90ecfb82df",
       "assetFingerprint": "108cf19b66bd8679b6f7065cc36081244d1b31464378c15e2cd6fc0d61d25533"
     },
     "lw-rook-walk-up-relax-clearance02-beat-locked": {
-      "decision": "undecided",
+      "decision": "hold",
       "sourceKey": "c6cb17fa-706b-4f49-947a-7142f6444108",
       "assetFingerprint": "99dd31d31262d4b04ff0216c426d9e3a0e6a154b10394976e8e29f8d173bb6f5"
     },
     "lw-rook-walk-down-relax-projectpose01-beat-locked": {
-      "decision": "undecided",
+      "decision": "keep",
       "sourceKey": "5ebd11f9-20a0-482e-8a4b-9d7b211128d1",
       "assetFingerprint": "3e5f0029e2a32e54c526350b00b8afe4b12f9ff1623b3fc686016b11f86a56ad"
     },
@@ -181,6 +171,11 @@
       "decision": "keep",
       "sourceKey": "e15646580a898474a196fe5acbe2e0be8014a476b8033e977b3fa2c8df736d85",
       "assetFingerprint": "fbac2adb05629f470c19a8c63cc69f404bac91551c0edd850275ceb2fa2f94ae"
+    },
+    "seb-walk-rear-low-sword-v2": {
+      "decision": "hold",
+      "sourceKey": "a1f34725-8eb2-4a79-9453-0567a8b085fe",
+      "assetFingerprint": "b2663ef967c3c4c30f49ce0633525fde61cfd2b6eab0ae733fa0af3fbcb1a3ef"
     },
     "seb-walk-front-low-sword-v2": {
       "decision": "keep",
@@ -298,7 +293,7 @@
       "assetFingerprint": "fe1730ce272aebaf028810801ee3f2ce992851a90257e7dcf4d07636fce7e9c8"
     },
     "jane-pile-bunker-windup-right-master-v1": {
-      "decision": "undecided",
+      "decision": "keep",
       "sourceKey": "33fcf50c5e777b1b77044ac615034cffdd79c71933080acb791d700923ec7e42",
       "assetFingerprint": "5d6486d05d59f9f671c00b6225b71a83cb5ef9ef0b9a8cd1db862fd3c8250b5e"
     },
@@ -322,21 +317,6 @@
       "sourceKey": "0bad2dc6-9972-4d36-9591-5e74aa93672b",
       "assetFingerprint": "29c75fe554c056bbfdfb798442719cd59141d7a74680f88469fee9171b2bf11b"
     },
-    "jane-pile-bunker-sprint-windup-right-master-v1": {
-      "decision": "undecided",
-      "sourceKey": "8d552c7dfb99e79742b2a99a32f337087bbabad75603acd5c0ed8055bf7842f9",
-      "assetFingerprint": "83068760e3768d98e64c187427fb30e52047973b9de07a5ef1935758883dfd92"
-    },
-    "jane-pile-bunker-sprint-windup-right-master-v2": {
-      "decision": "undecided",
-      "sourceKey": "7b9def088075d4280cabcbf5388a690673aab3648d6d9ad873ef27a2d6a44efa",
-      "assetFingerprint": "789ba4905807c93afbdf656aeac807783b5ce22a2b5cd072a84a9a2b6d3bfc9d"
-    },
-    "jane-pile-bunker-sprint-windup-right-master-v3": {
-      "decision": "undecided",
-      "sourceKey": "ad997597ac3e9b4bcdc2880753f5a85501b70516dad5c3090ff23c584c178e6b",
-      "assetFingerprint": "7165117f8abbab7d7939b4c6af9daab99b18fd4e22c7d08b9b785cff0f966a4e"
-    },
     "jane-pile-bunker-sprint-charge-right-v5": {
       "decision": "keep",
       "sourceKey": "eba3cbcc-30be-407d-b892-d52ed9603245",
@@ -346,6 +326,451 @@
       "decision": "keep",
       "sourceKey": "c7225cb7-e861-45f2-bbde-02cf2a46b0dd",
       "assetFingerprint": "a806285be7043ee4772ed5ce2ed155c593e5b77f9f0c1060dd0bc7224e38f6f8"
+    },
+    "seb-master-down-left-low-sword-v1": {
+      "decision": "keep",
+      "sourceKey": "1025bd8287af618dc313805d53148f0a054c645b2f61910b0070494aa9c0850f",
+      "assetFingerprint": "87e6592c345e09724e0ca229cbb6ca1e0f9b323b7845e475b151e0e2ce8eb140"
+    },
+    "seb-master-down-right-low-sword-v1": {
+      "decision": "keep",
+      "sourceKey": "111d254897fa6a451c4cbb6758c4378360dfbe21ee45bafe37b8f48c1ea64a83",
+      "assetFingerprint": "03380e81664605f7a6a42355bce44042f92474223d5d368f87f03f6afcba6ee4"
+    },
+    "seb-master-up-left-low-sword-v1": {
+      "decision": "keep",
+      "sourceKey": "13e6598bd3a3784e1b7e8eaf68b9f2b9e4330949cb4e916e6fcbea440225984c",
+      "assetFingerprint": "e4fa1a0819c68a7ce3799b9b50bbea971e45aa83d6dc28d8f00bc60ae92cc964"
+    },
+    "seb-master-up-right-low-sword-v1": {
+      "decision": "keep",
+      "sourceKey": "3a8eb0735ba241f02d3076b7c50132bc3ad5b484f0d5eeb4ae1551c35570320d",
+      "assetFingerprint": "06d3ee8dce37b8634aeb7e9c2174e0f001dbf8032dc9bdb240fd9b35dcac41eb"
+    },
+    "seb-walk-rear-low-sword-continuous-v2": {
+      "decision": "hold",
+      "sourceKey": "d81cb0fa-b12d-47d4-a6ea-4426e72a1bb0",
+      "assetFingerprint": "5ad1b9cde3e0a4226b1a851893e1c59bbeee3925545b5e8f40a2d1eeafed2a11"
+    },
+    "seb-run-front-low-sword-loop-v1": {
+      "decision": "hold",
+      "sourceKey": "ccebc2fc-5b56-4945-81b7-bfbe5b1f0f68",
+      "assetFingerprint": "732a3799adba48295b1e9a5d24b0497d9dbe6c195cf3a51f8ef424f5809b4f68"
+    },
+    "seb-run-front-low-sword-continuous-v1": {
+      "decision": "hold",
+      "sourceKey": "bef6463a-8e8c-4513-ad26-2451e8ccd667",
+      "assetFingerprint": "77a13c48347a8994460ef6e8aff91a0724701c71e5448fc2150117b42ad6cb9f"
+    },
+    "seb-run-rear-low-sword-continuous-v1": {
+      "decision": "hold",
+      "sourceKey": "da5298b2-ced5-446e-9196-c43674519eb1",
+      "assetFingerprint": "9bddb32b8b2d3e44c697ecd58434f35f2a91afa85478baf69808191d910bcf08"
+    },
+    "seb-walk-down-left-low-sword-loop-v1": {
+      "decision": "hold",
+      "sourceKey": "ff8dd789-ab9b-4417-8a4d-6653b57e1aff",
+      "assetFingerprint": "255f56cb45ce74b645d6d9b682cef530232b14215c340d2f1a0db03dbecf8af6"
+    },
+    "seb-walk-down-left-low-sword-continuous-v1": {
+      "decision": "hold",
+      "sourceKey": "3f3bf1f4-25d7-4b6a-a7cd-13b778e1ef42",
+      "assetFingerprint": "1818ec3f69034138073bdeb45270614ccc27ef1e2d90a50bc0e15ca8084dacc7"
+    },
+    "seb-walk-down-right-low-sword-loop-v1": {
+      "decision": "hold",
+      "sourceKey": "e6a8b103-9ee4-4394-b16c-d8cfebb16177",
+      "assetFingerprint": "48ce75179d70fcb9ba65727906863853c2da59e63f558ae57adb377f09ecea36"
+    },
+    "seb-walk-up-left-low-sword-loop-v1": {
+      "decision": "keep",
+      "sourceKey": "d942c5a2-c77a-424d-a3d0-751ab635af12",
+      "assetFingerprint": "3fa72c2453efe6a532f49118e0666919c313fcc1a866cf8b72fd3f1ae7aa73ed"
+    },
+    "seb-walk-up-right-low-sword-continuous-v1": {
+      "decision": "hold",
+      "sourceKey": "cdf020d3-cb0a-4066-af68-e4b1a4f4c320",
+      "assetFingerprint": "d79a95837da8ca4b5de764c8420cc963b4655680cbbeea889c1ce680dc2f6fef"
+    },
+    "seb-run-down-left-low-sword-continuous-v1": {
+      "decision": "hold",
+      "sourceKey": "488d745e-7573-4eda-bcba-8c6b39a687e9",
+      "assetFingerprint": "718f3fe5c8f1d4bc71567357bfb31ace741794b1435f62c37625b8959d124464"
+    },
+    "seb-run-down-right-low-sword-loop-v1": {
+      "decision": "hold",
+      "sourceKey": "cd5a4a62-f4a2-4653-bda4-4302893879ba",
+      "assetFingerprint": "d7bd5c5752bd93c97da69c8d8529a29051c1ab78f7708e4fa1c742815d926616"
+    },
+    "seb-run-down-right-low-sword-continuous-v1": {
+      "decision": "hold",
+      "sourceKey": "30cb5e27-c0d0-4fcd-8f93-ad6469a49e7b",
+      "assetFingerprint": "f1cd81922da744a9858c86d8a73867a275de824a8372f0389ba71789341beef8"
+    },
+    "seb-run-up-left-low-sword-continuous-v1": {
+      "decision": "keep",
+      "sourceKey": "150414fa-bc21-427a-8e02-1c682d04c141",
+      "assetFingerprint": "29bcc7cb641a6472b300a4a7ec15e0bea7b5f2491959dd078870e18761ffd851"
+    },
+    "enemy-sporeback-master-v1": {
+      "decision": "keep",
+      "sourceKey": "fcdd4f37b342e9405fadcb186987ab037c12b519a304fe5e2c6ea9dccf12b05d",
+      "assetFingerprint": "e2465c6eae94c58ffba723b46564c531051a7ffc64a0ee3ad4e67f0b7435e746"
+    },
+    "enemy-gate-rusher-master-v1": {
+      "decision": "keep",
+      "sourceKey": "dc49f2f28cfdef01eb0ca32af43f18967f5f8222439b051587ffdb2da81d7aec",
+      "assetFingerprint": "94e3ca3b6b7d7e11e7bb79d23ec11f9e11e78fed92e3ca4815da6683253ccab7"
+    },
+    "enemy-clasp-mite-master-v1": {
+      "decision": "undecided",
+      "sourceKey": "6e77ac7e9dd23608cd622f979342b1850b5ff62016ed9ae0f53d8de75333342e",
+      "assetFingerprint": "404661637d539dade26e1c26fbf04d21d6542566e3971d6738db4a5ccc6c06d6"
+    },
+    "enemy-tumble-shell-master-v1": {
+      "decision": "undecided",
+      "sourceKey": "8fe3132625754d64b4b717c00fe88d03e4c13a31d6e2251f07969ce5b3ddab3d",
+      "assetFingerprint": "39278ded76c12e830ac474aff30535e65d6550286c1bcca621ebb672e9acad16"
+    },
+    "enemy-kilnback-master-v1": {
+      "decision": "undecided",
+      "sourceKey": "11d0b66c97895340eada4f5b11405d05bfd8b70b49612127709c8381a62238f9",
+      "assetFingerprint": "5d9a0963edb1c9979b116e87ef497a6a2b24e3e703e12297bb5d30248a0ba816"
+    },
+    "enemy-arc-jelly-master-v1": {
+      "decision": "undecided",
+      "sourceKey": "121bde22242b85c25e7ec9aea1c33758e51ed7b44e3d65fbeb130ff437b4cd4a",
+      "assetFingerprint": "04d447d1b73dd2db587dc784d60737d1d2fe9707e44a52499b246485e6a4fe64"
+    },
+    "enemy-glass-skirmisher-master-v1": {
+      "decision": "undecided",
+      "sourceKey": "ada5e13267c44912ac43c73bd4a1bb325af4228e2aa2d6558ac37a5aa3f2f26b",
+      "assetFingerprint": "650c59f8b4dbcd65ccb5e40b77515dbbfdbd12433b71c5f82d5885335210dea0"
+    },
+    "enemy-sporeback-vent-poison-v2": {
+      "decision": "hold",
+      "sourceKey": "0ac37a6f6a4a054648d888fa90d6659b9284df0487693d2014eee6d77859e5a2",
+      "assetFingerprint": "6f7636cdcb33287a29050998c19f9f9871288a41b578d57ff87462fc553f5c51"
+    },
+    "clasp-mite-rescue-rook-front-v3": {
+      "decision": "undecided",
+      "sourceKey": "f11f3ca41a4ff6b34266f827e69cc640dd87717a4965ef6dfe3a8885177b0b1f",
+      "assetFingerprint": "96808f007552f1c8172c05f92ca7fd9771d7e23ae89b2833d4e6933175c16cd1"
+    },
+    "clasp-mite-rescue-rook-right-v3": {
+      "decision": "undecided",
+      "sourceKey": "f251f86ff614ba2c23c38cf8b0a63ea7316f84d9be8bc4e718c58745a9e1695e",
+      "assetFingerprint": "d2aaacdff2c45fa09e7d65a91777777ac2407c18da75cb71eba84ec2e9517fcd"
+    },
+    "clasp-mite-rescue-rook-rear-v3": {
+      "decision": "undecided",
+      "sourceKey": "9d09c828726dbd7c3bdad4ba0cbaf897e52c0675482a0567d38b4c0f20de1ccb",
+      "assetFingerprint": "0c0fac459364d1e68c966681e7bfe7ead529dce6076e137029b6ffb5ad311c2a"
+    },
+    "clasp-mite-rescue-rook-left-v3": {
+      "decision": "undecided",
+      "sourceKey": "c83695d63677412fef88dddb606e145b7ecfd34810fd6457bfbd4eb63bd699dc",
+      "assetFingerprint": "6361402f6898f6889c4d1df7ddf550c5c262f5599676bf762bf8a36450fd291b"
+    },
+    "clasp-mite-rescue-rook-down-left-v4": {
+      "decision": "undecided",
+      "sourceKey": "02bab8d9320a0c65d7c81efc3a09c8a41d799414b1128a695aed1e2302db02b3",
+      "assetFingerprint": "e8f01a9c905a2eaf82658c2e49700a57cae5033fdbfb35c6bc926c921d1436f9"
+    },
+    "clasp-mite-rescue-rook-down-right-v4": {
+      "decision": "undecided",
+      "sourceKey": "fc34489b31b1d48983cd96b76a67cc575da13d8fa05c86aafdfb3b4fdaf79712",
+      "assetFingerprint": "11b6cec64ed61cbf2046dbbaf3b0cc22b7e336155d22f5c23f99b4ae2b002d45"
+    },
+    "clasp-mite-rescue-rook-up-left-v4": {
+      "decision": "undecided",
+      "sourceKey": "87856312070aed89c29db03e9d7e168640346265e0764184741926048f257290",
+      "assetFingerprint": "eb616b492e06a4bdaac10f6472ea4570c04686b65eb995e8dec767678eff820f"
+    },
+    "clasp-mite-rescue-rook-up-right-v4": {
+      "decision": "undecided",
+      "sourceKey": "4537b6aeaa09b5177dfd7df1c3fc6df8c599c19f9b9e906fa7b63a8fb6bcc370",
+      "assetFingerprint": "115ba2c95b7da5a7cd06f21ab999ac571da85002c6e8de0db225e0b5adee7e99"
+    },
+    "clasp-mite-rescue-jane-down-left-v1": {
+      "decision": "undecided",
+      "sourceKey": "f9abecf4fd006b11c6607f7718ccedec2aa2c9899740329d0f725c29d9bd3f95",
+      "assetFingerprint": "df39ab9db50a0fe1c8b34b2c3a3e4e975e0820910b13ce25a03fc093622bd63a"
+    },
+    "clasp-mite-rescue-jane-down-right-v1": {
+      "decision": "undecided",
+      "sourceKey": "e97ce30443d7d3f3c78900ff363ed1bb42406519d940c80a4a62f8e6978490cb",
+      "assetFingerprint": "2b9b89e81b0308e0472d436b733eea12bb36a150ea41c6ef43ec78e3cd70702e"
+    },
+    "clasp-mite-rescue-jane-up-left-v1": {
+      "decision": "undecided",
+      "sourceKey": "9101c6980447bdeb312906075355624514f83ca62bbe35f2e04d6ce2ab7c10f2",
+      "assetFingerprint": "bd506f4670986a62e213712273ef48872e2596f239e962d863aa34699802b586"
+    },
+    "clasp-mite-rescue-jane-up-right-v1": {
+      "decision": "undecided",
+      "sourceKey": "43a2c363816be2a557684fd44bacfd6d54cc0e03ff12489b034d34c71f4a1d75",
+      "assetFingerprint": "c2e7d06d59f3efbb89fb0f42db4930c572936f16925033680ec33fdb4fa55923"
+    },
+    "enemy-clasp-mite-pounce-latch-v1": {
+      "decision": "hold",
+      "sourceKey": "5e427ac9-6671-4ebb-8b4f-f2fc527d8708",
+      "assetFingerprint": "85f7c56c1d1ad2aa4c68ee7d4e16a1e53a0a3865ced34811ef09e557ee029059"
+    },
+    "enemy-clasp-mite-clasped-master-v1": {
+      "decision": "undecided",
+      "sourceKey": "ceaefd3b71451f57933a50da5df542ed5dee83ba228a0b6673c332b57e128079",
+      "assetFingerprint": "e0ef74814cf96ac06f4571c5ab710c4b66f05611a615df41abf02d781630c193"
+    },
+    "enemy-tumble-shell-curled-master-v1": {
+      "decision": "undecided",
+      "sourceKey": "2ddff72fb872769c539a5b5152e09ec971ad35497c7358f6be817b2f0dd33206",
+      "assetFingerprint": "1307b2a866acd4256c5c43b53b7bfeedcfd88b76d6788132a77b8e8af1671317"
+    },
+    "clasp-mite-rescue-rook-front-v5": {
+      "decision": "undecided",
+      "sourceKey": "7d73fe8c01bda8d928d74f7fcc1f8c57cef3d36ef59c80c97fc738b72dcedd0b",
+      "assetFingerprint": "b10ab6cef70cd87d795e926e40153f0ced641e24030865a2f2ce4821a5333000"
+    },
+    "clasp-mite-rescue-rook-right-v5": {
+      "decision": "undecided",
+      "sourceKey": "6262abd7d697355efbf12f53723fd069115b9783a8c1a1dbd15026c2b710da7c",
+      "assetFingerprint": "e33a3bed5eb8852b8d6ba9d117969c050f345ff96f89fcafa5b1a62f63dd3193"
+    },
+    "clasp-mite-rescue-rook-rear-v5": {
+      "decision": "undecided",
+      "sourceKey": "e798ab7f868841a2d2d01749f31fe9bde97e3be6e0646d228cec75aeba59264e",
+      "assetFingerprint": "6ed7ef029dd8ba53e9eed8136765c39758e7684bc7e048035ac1d9f99a3d9eb8"
+    },
+    "clasp-mite-rescue-rook-left-v5": {
+      "decision": "undecided",
+      "sourceKey": "d69dd964aa9e3de6e667704e3bcb42a043e5fd4e72f982218df31dd06ff550bd",
+      "assetFingerprint": "23bdba804abbcc9c27945257e48ed9f49e8232adabc8a9e0421184a0a2e7cd5b"
+    },
+    "clasp-mite-rescue-rook-down-right-v6": {
+      "decision": "undecided",
+      "sourceKey": "a0e42fac0d45c66b1bf4e05099744ee93c4e6e282852446284b3c0133e6888ae",
+      "assetFingerprint": "864fd5d298f93de10f50ee897368a0591cb34d64046b90d0d06d4808eb29da32"
+    },
+    "clasp-mite-rescue-rook-up-left-v6": {
+      "decision": "undecided",
+      "sourceKey": "761c98fc9697314bebf57a38de373a3d842f1de4cfef021b3d9829e82b1ac084",
+      "assetFingerprint": "0690ccc61bf018d79ccf54ffe050c025ad4c5635fbd38858c687b51ef664fbc3"
+    },
+    "clasp-mite-rescue-rook-up-right-v6": {
+      "decision": "undecided",
+      "sourceKey": "c9ed2c11081e8f23081df186c2c45c0d331bdb0c9b638f2c3136f7a95fc5a2e3",
+      "assetFingerprint": "2aa674e65f534159a457d22b73f745657fcc12dfd39141863390b43b59476e91"
+    },
+    "clasp-mite-rescue-kest-down-left-v1": {
+      "decision": "undecided",
+      "sourceKey": "15e2da8f6bb546c060121073af8cceffd5180b32a81e4bbf4d71ad300ce216c5",
+      "assetFingerprint": "e69a1bd4ef8810ac3a05c23ef0b452e018e9f6d9af665c02fa0d32a04bdb691e"
+    },
+    "clasp-mite-rescue-kest-down-right-v1": {
+      "decision": "undecided",
+      "sourceKey": "a170cb47cb5b9db1c76eb21277077a9d8ccf6f6d566127c61772beb9db9fb152",
+      "assetFingerprint": "53acbc60f183b66d4e28e0f28579201b5863207894d84a7bcb7cfef61de819c7"
+    },
+    "clasp-mite-rescue-kest-up-left-v1": {
+      "decision": "undecided",
+      "sourceKey": "2d07941ed0e2be89e9fbc7d99f4c22605f32311db755d4256f8ee64aac08b1b0",
+      "assetFingerprint": "aded6f1a4cbd69414541b7dab2925bd9269ac4332af654b6e3d9a9f4491d4614"
+    },
+    "clasp-mite-rescue-kest-up-right-v1": {
+      "decision": "undecided",
+      "sourceKey": "0b1d803da15d8fa6d40f84c52590f44c209df99dacd090a85bcc1fb3c3729c58",
+      "assetFingerprint": "82bcb2867b083e1d2bb5aea5b4a11c994fcb5297ce8df9b3173901c29829cc91"
+    },
+    "clasp-mite-rescue-rook-down-left-v6": {
+      "decision": "undecided",
+      "sourceKey": "b7715846dff5c30211e0fbc819e1f1c8cff63811994636831a8012d8a96132a4",
+      "assetFingerprint": "885fd4be1e6cb01fcd37a33f6137b2e4349811e26757c620b0d7dcb81c33415e"
+    },
+    "enemy-tumble-shell-roll-knockdown-v1": {
+      "decision": "hold",
+      "sourceKey": "95081c88-037f-4211-8a72-b866eb57aa84",
+      "assetFingerprint": "5951acd824c7932814ce891143f256a702310bd480f74dd255ebc0332b143400"
+    },
+    "enemy-arc-jelly-arc-sweep-v1": {
+      "decision": "hold",
+      "sourceKey": "34cb22f8-5fe9-49fe-a3ad-3631385b8af6",
+      "assetFingerprint": "f511e30d05d00c763df60478ee78b21e9b0d3c3f6da37ee2a913e3d17de43fba"
+    },
+    "enemy-arc-jelly-arc-sweep-charge-v2": {
+      "decision": "hold",
+      "sourceKey": "34cb22f8-5fe9-49fe-a3ad-3631385b8af6",
+      "assetFingerprint": "3b0178c315cb597a77c0ded4aee720ef49d591a12819580b18e6800404cc3524"
+    },
+    "enemy-arc-jelly-arc-sweep-release-v2": {
+      "decision": "hold",
+      "sourceKey": "34cb22f8-5fe9-49fe-a3ad-3631385b8af6",
+      "assetFingerprint": "61f89bff136b25419a4e0431d5093072c6d5bacbcc7837f57e3824515ebee1c6"
+    },
+    "enemy-arc-jelly-arc-sweep-settle-v2": {
+      "decision": "hold",
+      "sourceKey": "34cb22f8-5fe9-49fe-a3ad-3631385b8af6",
+      "assetFingerprint": "41a47721556822dcdddcd517af15a8b2b60a4248f20994d7c672fa3705a0a6c8"
+    },
+    "enemy-kilnback-raised-forelegs-master-v1": {
+      "decision": "undecided",
+      "sourceKey": "3e06308b06fec110ef4b7fddc4cd03c693f09bf1ab6cfb36fa46d71a1c6053aa",
+      "assetFingerprint": "6518e33797f7427b920761f6ff2de0a13bb0691c7f228997faf5d9341327f4be"
+    },
+    "enemy-kilnback-slam-impact-master-v1": {
+      "decision": "undecided",
+      "sourceKey": "7f799a2454e4bfe45ac23bd1b7d70f275601ab28edf34c964af624304bf3ef25",
+      "assetFingerprint": "cd55c37c6cc1b18dd46bb66e77dd7bc14d89016a649b20a5c65d508de9f63ffb"
+    },
+    "enemy-gate-rusher-loaded-rush-master-v1": {
+      "decision": "keep",
+      "sourceKey": "70836b13a537d85b4dcb33105b42bf3c7936965f905bdd81112b0c3b142a6912",
+      "assetFingerprint": "e57d4d31521460788d6a6a0e1c81b906e9e1e6b74bd918c566f942a931a2b18d"
+    },
+    "enemy-gate-rusher-braked-master-v1": {
+      "decision": "keep",
+      "sourceKey": "d2e46d396bcac51de2551cc4c50d03f017d58b6d5e4c2bd1421bb6d757f2d505",
+      "assetFingerprint": "7df9aec76c49a875452f82b1965af1296b2eab4ee2b88ce2fc15d6fb8e721f0e"
+    },
+    "enemy-sporeback-venting-master-v1": {
+      "decision": "keep",
+      "sourceKey": "0ac37a6f6a4a054648d888fa90d6659b9284df0487693d2014eee6d77859e5a2",
+      "assetFingerprint": "607bde1ea498dd013b3b3c90b11d1d6330a44ad5112399f7833c78b6755fd013"
+    },
+    "enemy-sporeback-collapsed-master-v1": {
+      "decision": "keep",
+      "sourceKey": "2d80bc664748a9756043152492c2c1fd57801aeee84984356cede986b703608d",
+      "assetFingerprint": "eaeb858740cc76fa4c86f6bcb58b5a9be29bf30fe7e19d03e5f66afc8c4b3031"
+    },
+    "enemy-arc-jelly-next-guard-master-v1": {
+      "decision": "undecided",
+      "sourceKey": "775b2c4358af4f391e34e82568ce92e0abf6cb4636d19a9999aff03940b5e561",
+      "assetFingerprint": "c92cae48b491ebb306ca4b71740af79b33fccb4d5e19fd520381074f8fdb6365"
+    },
+    "enemy-arc-jelly-settled-end-master-v1": {
+      "decision": "undecided",
+      "sourceKey": "f994a189b896289eb95b16dd949c87e4ee7c7855d21c8c51b69c43226705416c",
+      "assetFingerprint": "c099c86007d4ad0f73c75467cc4580ffac06f468f39a2c46d99b4983da29da09"
+    },
+    "enemy-sporeback-idle-v1": {
+      "decision": "keep",
+      "sourceKey": "b448e39b-9d5a-4d70-8874-1dac07205349",
+      "assetFingerprint": "5bf8765ed67b9620a7b6b4a90f5c0180b778284221c5c69434756ab43008878b"
+    },
+    "enemy-gate-rusher-idle-v1": {
+      "decision": "keep",
+      "sourceKey": "898604c6-710f-406a-b7c6-cea3f96460f7",
+      "assetFingerprint": "07e46201ee52e086d48c8fd584e22ce1263077d1459b8fb2761b8915365d513b"
+    },
+    "enemy-tumble-shell-closed-roll-cyclic-v1": {
+      "decision": "keep",
+      "sourceKey": "2ddff72fb872769c539a5b5152e09ec971ad35497c7358f6be817b2f0dd33206",
+      "assetFingerprint": "5e39732d8870cf35b2091acc2036c6d43227a24079ac501624291eac86abd205"
+    },
+    "clasp-mite-rescue-jane-front-v3": {
+      "decision": "keep",
+      "sourceKey": "504725bca0b5878f67e7a2f99e7e4c96ee76b2a9373c17821e051d81c146915b",
+      "assetFingerprint": "d944857651f81f3a3e929a784abfeace72daee18843c69170ad870a9ff23174c"
+    },
+    "clasp-mite-rescue-jane-left-v3": {
+      "decision": "keep",
+      "sourceKey": "7de1398cf4efcc714c64381b81311b8d19282a098fb9839ba739c21ef738079d",
+      "assetFingerprint": "5ea8d23302b96baee6e8843ca906a7c13404065dfb6b6d879ca468cec8949760"
+    },
+    "clasp-mite-rescue-jane-up-left-v3": {
+      "decision": "keep",
+      "sourceKey": "ceb2b1cda44cbf533bea676825c7bd580ba1b23ca59825a817a9e7bd4f26d0e1",
+      "assetFingerprint": "56256c23791054af763ef144d62a840476f148335dcaddbc5ae501c04bc43404"
+    },
+    "enemy-arc-jelly-idle-v1": {
+      "decision": "hold",
+      "sourceKey": "5a66682d-7a6a-42ba-bc56-8deb88cb02e4",
+      "assetFingerprint": "69c16b5ba780dea44305b0d35bc5c163c95251561bde6d67da510f91e5ff0779"
+    },
+    "enemy-clasp-mite-locomotion-loop-v1": {
+      "decision": "keep",
+      "sourceKey": "1bd44657-ae12-4d0c-b6ac-b2f69fa3c7f3",
+      "assetFingerprint": "2ddc95de68fa79e58628953422dd8f9a39dddf884c79c6e76844af1f01bb568e"
+    },
+    "enemy-sporeback-left-profile-master-v1": {
+      "decision": "keep",
+      "sourceKey": "4867238b11025fc382aca9d486fc042a93b9df7999a76cf1dbeaa60d738624e0",
+      "assetFingerprint": "09a95cf363409ce1f3e34d8b4ca6cf0d829ae6c436146c6a84782b72928e9f3e"
+    },
+    "enemy-kilnback-left-profile-master-v1": {
+      "decision": "undecided",
+      "sourceKey": "5ea96fcddb8d6195435561f62dca998e2723ac2990872b932a128da9d7d9a691",
+      "assetFingerprint": "fc3bf3a13deb57f532d770edc28c1b1f719944a6265fe7861c69e009f2c269f7"
+    },
+    "enemy-tumble-shell-right-open-profile-master-v1": {
+      "decision": "undecided",
+      "sourceKey": "d09f983dea1e5278487bdb0e67a3861772938e89140e4d40920281553cc146bb",
+      "assetFingerprint": "3fd85e838b2b20536c63e8e9f2f0f2bbc5c987167dbdecf3a85c51fdd43c5aa9"
+    },
+    "enemy-tumble-shell-closed-roll-matched-v2": {
+      "decision": "keep",
+      "sourceKey": "6d696cb8-d82e-41bb-ad2f-0e5629ab24ed",
+      "assetFingerprint": "8666009b3a636910d2b2da5c46a04c747e02b1205c5fc60b4d053fd2fe84d004"
+    },
+    "enemy-glass-skirmisher-lateral-dodge-v1": {
+      "decision": "hold",
+      "sourceKey": "66ecb45c-a08f-4dcb-98e6-682235f053f5",
+      "assetFingerprint": "24ea076a07c380d79e3f92e2d93137ff699c93d109fd2d8d9a6e68bf8808f996"
+    },
+    "enemy-glass-skirmisher-idle-v1": {
+      "decision": "keep",
+      "sourceKey": "1ed0ba15-8c5d-4cf1-8dad-3208f5482600",
+      "assetFingerprint": "bc905ba0eeb9be2451f2e066fb9c65c925379dc71a233778b82ee5761a51739c"
+    },
+    "enemy-arc-jelly-arc-sweep-return-to-guard-v1": {
+      "decision": "hold",
+      "sourceKey": "2269e38c-953f-4da0-b968-a9b316d6f34a",
+      "assetFingerprint": "e7107b9cf5eb57130cd758b35b5a5a886a36375f88b02989bd46b2d7f1ed7d09"
+    },
+    "enemy-tumble-shell-return-from-roll-v2": {
+      "decision": "hold",
+      "sourceKey": "258ad2d0-85cb-48de-89a1-9964bd6246e9",
+      "assetFingerprint": "42119b667c60fa5bc5625e75bd5d1bc201137f564efd155f1ba57633ca262ab1"
+    },
+    "enemy-clasp-mite-stun-stagger-hold-v2": {
+      "decision": "keep",
+      "sourceKey": "85a84d6b-5700-4e65-b834-d2b37a140e16",
+      "assetFingerprint": "84385789ac1e5bb7569cd1e8d64c60aad0c59d5d21f3b2296fd688f41134f8ef"
+    },
+    "enemy-clasp-mite-stun-recover-v2": {
+      "decision": "keep",
+      "sourceKey": "85a84d6b-5700-4e65-b834-d2b37a140e16",
+      "assetFingerprint": "c41c2ac18b1f25901918f46cd2e1e563c43a8d22607a1e1d43fc504583ef4d01"
+    },
+    "enemy-gate-rusher-locomotion-loop-v3": {
+      "decision": "keep",
+      "sourceKey": "88a453a4-6e79-4389-babe-8277f4cef01f",
+      "assetFingerprint": "674e26969892dbebd9bd999e529f55519dee7f8247bbea56ced3a0c6a6055b92"
+    },
+    "enemy-gate-rusher-locomotion-continuous-v2": {
+      "decision": "hold",
+      "sourceKey": "bc0c8651-f847-40f1-ab64-df2e677697a8",
+      "assetFingerprint": "3c2a6638d5667a72b9385c2e9cc6e35f440ffebb29710312a964a1ca12c05514"
+    },
+    "enemy-kilnback-locomotion-loop-v3": {
+      "decision": "keep",
+      "sourceKey": "00ff4337-854b-49ef-8c5d-a3a3a1974139",
+      "assetFingerprint": "b64b63323ae659464d9cc53892c1e58bf80ce24c5fd202efd9add6b77899299f"
+    },
+    "enemy-kilnback-locomotion-continuous-v2": {
+      "decision": "hold",
+      "sourceKey": "929e9175-cc06-4cdf-91c3-6b220bf13527",
+      "assetFingerprint": "30a705661f3bf6f0aaac9947a03a0d2b9996652ad7743fa19910e4df3cdd244a"
+    },
+    "enemy-tumble-shell-locomotion-loop-v2": {
+      "decision": "keep",
+      "sourceKey": "56694df3-5caa-42bf-9517-8e059caa276f",
+      "assetFingerprint": "4f94a96466c9b44059a8484cad3c980219b20ec79f912240d4ce15cf738680df"
+    },
+    "enemy-tumble-shell-locomotion-continuous-v2": {
+      "decision": "hold",
+      "sourceKey": "3fe099c7-e393-45cd-a5c0-76af92290f26",
+      "assetFingerprint": "5c0800e28ddeef98dee9eea2785d300816689a7ec26bf3a9d604672f62f777bc"
     }
   }
 }
