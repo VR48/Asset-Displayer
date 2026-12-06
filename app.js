@@ -55,6 +55,7 @@ function branchGroup(node,filtering,partition){
  items.append(assetButton(set,'Source'));for(const child of children)items.append(branchGroup(child,filtering,partition));group.append(toggle,items);return group;
 }
 function list(){
+ const sidebar=$('list').closest('aside'), sidebarTop=sidebar.scrollTop, listTop=$('list').scrollTop;
  const focusKey=$('list').contains(document.activeElement)?document.activeElement.dataset.navigation:null;
  const {review,approved,pending,reviewCount,approvedCount}=reviewNavigation(data.sets,decisions,data.redo_slots??[],{character:$('character').value,category:$('category').value,lingeringKeeps:new Set(session.reviewIteration.touched)}),filtering=!!($('character').value||$('category').value);
  // Keep the native details/summary mounted: open state and keyboard focus survive
@@ -73,6 +74,8 @@ function list(){
  if(focusKey)for(const b of $('list').querySelectorAll('[data-navigation]'))if(b.dataset.navigation===focusKey){
   if($('approved-list').contains(b)&&!$('owner-approved').open)$('approved-summary').focus({preventScroll:true});else b.focus({preventScroll:true});break;
  }
+ sidebar.scrollTop=sidebarTop;
+ $('list').scrollTop=listTop;
 }
 function image(index,set=current){
  const key=set.frames[index].url;
@@ -124,6 +127,7 @@ function select(s){
  $('comparison-reason').textContent=baseline?`Existing slot: ${s.replacement.slot} · ${s.replacement.phase}. Compare against the Original runtime bank snapshot (${comparisons.sourceCommit.slice(0,8)}). Approval applies to this slot and phase only.`:'';$('comparison-reason').hidden=!baseline;
  $('compare').hidden=!baseline;$('compare').textContent='Compare';$('compare').setAttribute('aria-pressed','false');$('previews').classList.remove('comparing');$('original-pane').hidden=true;$('candidate-label').hidden=true;
  $('original-info').textContent='';
+ if(matchMedia('(min-width:601px)').matches)$('candidate-panel').scrollTop=0;
  $('replacement-row').hidden=!baseline;$('replace-approved').disabled=!baseline;$('replace-approved').checked=decisions[s.name]?.replaceApproved===true;
  $('replacement-label').textContent=baseline?`Authorize replacing ${s.replacement.slot} (${s.replacement.phase}) with this candidate.`:'';
 }
