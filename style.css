@@ -27,6 +27,7 @@
  body{display:grid;grid-template-rows:auto auto minmax(0,1fr);height:100vh;height:100dvh;overflow:hidden}
  main{height:auto!important;min-height:0;grid-template-columns:310px minmax(0,1fr);grid-template-rows:minmax(0,1fr)}
  main>aside,#candidate-panel{min-height:0;min-width:0;max-height:none;overflow:auto;overscroll-behavior-y:contain}
+ #candidate-panel{overflow-anchor:none}
 }
 @media (601px <= width <= 850px){main{grid-template-columns:220px minmax(0,1fr)}}
 @media (max-width:600px){main>aside{overflow:visible}#list{overscroll-behavior-y:contain}}

@@ -107,6 +107,13 @@ async function draw(index){
  }catch{if(stamp===generation&&frame===index)$('time').textContent='Frame could not be loaded';}
 }
 function select(s){
+ const panel=$('candidate-panel'), top=panel.scrollTop;
+ const edge=panel.getBoundingClientRect().top;
+ // Keep the control or note in view if the new preview changes the layout.
+ const anchor=top>0?[...panel.querySelectorAll('.controls,.details')].reverse().find(el=>{
+  const box=el.getBoundingClientRect();return box.bottom>edge && box.top<edge+panel.clientHeight/2;
+ }):null;
+ const anchorY=anchor?.getBoundingClientRect().top;
  const video=$('native-video');video.pause();video.removeAttribute('src');video.load();video.hidden=true;$('native-player').hidden=true;$('anchor-overlay').hidden=true;nativeAnchor=null;$('canvas').hidden=false;
  generation++;cache.clear();current=s;playing=false;position=0;elapsed=0;frame=0;last=performance.now();comparing=false;baseline=baselineFor(s,comparisons);originalFrame=-1;originalPaint++;
  $('title').textContent=String(s.number).padStart(2,'0')+' · '+(s.branch_label?s.branch_label+' · ':'')+s.name;$('approval').textContent=categoryLabels[s.approval_category]+(decisions[s.name]?.needsReview?' · Previous '+decisions[s.name].previousDecision+' needs source-version review':'');
@@ -127,9 +134,9 @@ function select(s){
  $('comparison-reason').textContent=baseline?`Existing slot: ${s.replacement.slot} · ${s.replacement.phase}. Compare against the Original runtime bank snapshot (${comparisons.sourceCommit.slice(0,8)}). Approval applies to this slot and phase only.`:'';$('comparison-reason').hidden=!baseline;
  $('compare').hidden=!baseline;$('compare').textContent='Compare';$('compare').setAttribute('aria-pressed','false');$('previews').classList.remove('comparing');$('original-pane').hidden=true;$('candidate-label').hidden=true;
  $('original-info').textContent='';
- if(matchMedia('(min-width:601px)').matches)$('candidate-panel').scrollTop=0;
  $('replacement-row').hidden=!baseline;$('replace-approved').disabled=!baseline;$('replace-approved').checked=decisions[s.name]?.replaceApproved===true;
  $('replacement-label').textContent=baseline?`Authorize replacing ${s.replacement.slot} (${s.replacement.phase}) with this candidate.`:'';
+ if(top>0)panel.scrollTop=anchor?panel.scrollTop+anchor.getBoundingClientRect().top-anchorY:top;
 }
 function save(){if($('decision').value!=='keep')$('replace-approved').checked=false;decisions[current.name]={decision:$('decision').value,notes:$('notes').value,mjJobUuid:current.source.mj_job_uuid,sourceKey:sourceIdentity(current),packageCategory:current.approval_category,assetFingerprint:versions.get(current.name),replaceApproved:!!baseline&&$('replace-approved').checked,replacementFingerprint:current.replacement?.baselineFingerprint};session.overrides[current.name]=decisions[current.name];session.editRevision=++revision;persistBrowser();list();decisionVisuals();}
 function vote(){if(!session.reviewIteration.touched.includes(current.name))session.reviewIteration.touched.push(current.name);save();}
