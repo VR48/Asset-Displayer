@@ -31,3 +31,14 @@
 }
 @media (601px <= width <= 850px){main{grid-template-columns:220px minmax(0,1fr)}}
 @media (max-width:600px){main>aside{overflow:visible}#list{overscroll-behavior-y:contain}}
+#transitions { margin-block: 1.2rem; }
+#transitions .endpoints { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .6rem; }
+#transitions figure { margin: .6rem 0; }
+#transitions img, #transitions video { width: 100%; height: auto; display: block; }
+#transitions video { max-width: 688px; margin-top: .4rem; }
+.clip[data-decision="hold"], #decision[data-decision="hold"], #decision option[value="hold"] { background: #243c65; color: #e5f1ff; border-color: #73a9fb; }
+#candidate-panel[data-decision="hold"] { border-color: #73a9fb; }
+#decision option[value="keep"] { background: #204334; color: #d4ffe3; }
+#decision option[value="skip"] { background: #41454e; color: #eee; }
+#decision option[value="delete"] { background: #602934; color: #ffe1e6; }
+#decision option[value="undecided"] { background: #19212c; color: #eee; }

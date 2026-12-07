@@ -1,0 +1,64 @@
+[
+  {
+    "key": "arc-sweep",
+    "assets": [
+      210,
+      213,
+      214,
+      215,
+      246
+    ],
+    "stages": [
+      {
+        "number": 213,
+        "label": "Charge",
+        "start": 0.0
+      },
+      {
+        "number": 214,
+        "label": "Release",
+        "start": 1.7083333333333333
+      },
+      {
+        "number": 215,
+        "label": "Settle",
+        "start": 3.2083333333333335
+      },
+      {
+        "number": 246,
+        "label": "Return to guard",
+        "start": 5.208333333333333
+      },
+      {
+        "number": 222,
+        "label": "Guard reference",
+        "start": 10.291666666666666
+      }
+    ]
+  },
+  {
+    "key": "tumble-roll",
+    "assets": [
+      208,
+      242,
+      247
+    ],
+    "stages": [
+      {
+        "number": 208,
+        "label": "Roll entry",
+        "start": 0.0
+      },
+      {
+        "number": 242,
+        "label": "Closed roll",
+        "start": 5.208333333333333
+      },
+      {
+        "number": 247,
+        "label": "Open shell",
+        "start": 6.208333333333333
+      }
+    ]
+  }
+]

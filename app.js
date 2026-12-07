@@ -1,14 +1,16 @@
-import {pendingRedoNotes} from './redo-slots.mjs?v=1.91.0';
-import {previewAnchor,drawAnchor} from './anchor.mjs?v=1.91.0';
+import {showTransitions} from './transition-review.mjs?v=1.92.0';
+import {pendingRedoNotes} from './redo-slots.mjs?v=1.92.0';
+import {previewAnchor,drawAnchor} from './anchor.mjs?v=1.92.0';
 
-import {FILE_NAME,catalogVersions,buildHandoff,sourceIdentity} from './handoff.mjs?v=1.91.0';
-import {frameAt,baselineFor,comparisonBounds} from './comparison.mjs?v=1.91.0';
-import {STORAGE_KEY,LEGACY_STORAGE_KEY,validateReviewState,loadReviewSession} from './review-state.mjs?v=1.91.0';
-import {reviewNavigation,initialReviewCandidate,restoreReviewIteration} from './review-navigation.mjs?v=1.91.0';
-import {midjourneySourceLink} from './source-link.mjs?v=1.91.0';
+import {FILE_NAME,catalogVersions,buildHandoff,sourceIdentity} from './handoff.mjs?v=1.92.0';
+import {frameAt,baselineFor,comparisonBounds} from './comparison.mjs?v=1.92.0';
+import {STORAGE_KEY,LEGACY_STORAGE_KEY,validateReviewState,loadReviewSession} from './review-state.mjs?v=1.92.0';
+import {reviewNavigation,initialReviewCandidate,restoreReviewIteration} from './review-navigation.mjs?v=1.92.0';
+import {midjourneySourceLink} from './source-link.mjs?v=1.92.0';
 const $=id=>document.getElementById(id), data=await(await fetch('./data.json',{cache:'no-cache'})).json();
+const sequences=await(await fetch('./transitions/sequences.json')).json();
 const comparisons=await(await fetch('./comparisons.json',{cache:'no-cache'})).json();
-const APP_VERSION='1.91.0';$('ad-version').textContent='v'+APP_VERSION;
+const APP_VERSION='1.92.0';$('ad-version').textContent='v'+APP_VERSION;
 const versions=await catalogVersions(data.sets);
 let published;
 try{const response=await fetch('./review-state.json',{cache:'no-cache'});if(!response.ok)throw Error('Saved status request failed.');published=validateReviewState(await response.json());}
@@ -114,6 +116,7 @@ function select(s){
   const box=el.getBoundingClientRect();return box.bottom>edge && box.top<edge+panel.clientHeight/2;
  }):null;
  const anchorY=anchor?.getBoundingClientRect().top;
+ showTransitions(s,sequences);
  const video=$('native-video');video.pause();video.removeAttribute('src');video.load();video.hidden=true;$('native-player').hidden=true;$('anchor-overlay').hidden=true;nativeAnchor=null;$('canvas').hidden=false;
  generation++;cache.clear();current=s;playing=false;position=0;elapsed=0;frame=0;last=performance.now();comparing=false;baseline=baselineFor(s,comparisons);originalFrame=-1;originalPaint++;
  $('title').textContent=String(s.number).padStart(2,'0')+' · '+(s.branch_label?s.branch_label+' · ':'')+s.name;$('approval').textContent=categoryLabels[s.approval_category]+(decisions[s.name]?.needsReview?' · Previous '+decisions[s.name].previousDecision+' needs source-version review':'');

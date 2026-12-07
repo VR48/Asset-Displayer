@@ -56,3 +56,27 @@ const published=validateReviewState(JSON.parse(await readFile(new URL('./review-
 const publicDecisions=sanitizeDecisions(Object.fromEntries(Object.entries(published.decisions).map(([id,e])=>[id,{...e,notes:''}])),manifest.sets,versions);
 for(const [id,entry] of Object.entries(published.decisions)){assert(manifest.sets.some(s=>s.name===id),'Deleted/unknown status retained: '+id);if(publicDecisions[id]?.needsReview)assert.equal(publicDecisions[id].decision,'undecided');else if(publicDecisions[id])assert.equal(publicDecisions[id].decision,entry.decision);}
 console.log(JSON.stringify({publishedReviewRevision:published.revision,keep:Object.values(publicDecisions).filter(e=>e.decision==='keep').length,skip:Object.values(publicDecisions).filter(e=>e.decision==='skip').length,notesPublished:false}));
+const sequences=JSON.parse(await readFile(new URL('./transitions/sequences.json',import.meta.url),'utf8'));
+const setsByNumber=new Map(manifest.sets.map(set=>[set.number,set]));
+const sequenceAssets=new Set();
+for(const sequence of sequences){
+ assert.match(sequence.key,/^[a-z0-9-]+$/);
+ assert(sequence.stages.length>=2);
+ const video=await readFile(new URL('./transitions/'+sequence.key+'.mp4',import.meta.url));
+ assert.equal(video.toString('ascii',4,8),'ftyp');
+ for(const number of sequence.assets){
+  assert(setsByNumber.has(number)&&!sequenceAssets.has(number));
+  sequenceAssets.add(number);
+ }
+ let time=0;
+ for(const stage of sequence.stages){
+  const set=setsByNumber.get(stage.number);
+  assert(set&&stage.label&&Math.abs(stage.start-time)<0.001);
+  for(const endpoint of ['start','end']){
+   const png=await readFile(new URL('./transitions/'+stage.number+'-'+endpoint+'.png',import.meta.url));
+   assert.equal(png.subarray(0,8).toString('hex'),'89504e470d0a1a0a');
+   assert.deepEqual([png.readUInt32BE(16),png.readUInt32BE(20)],set.geometry.canvas);
+  }
+  time+=set.media_kind==='image'?1:set.duration_verified_ms/1000;
+ }
+}

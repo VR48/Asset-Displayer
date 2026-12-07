@@ -6,7 +6,8 @@ import {catalogVersions,buildHandoff,importHandoff,sanitizeDecisions} from './ha
 const sets=JSON.parse(await readFile(new URL('./data.json',import.meta.url))).sets;
 const catalog=JSON.parse(await readFile(new URL('./comparisons.json',import.meta.url)));
 test('only verified character/action/bearing/phase targets expose a comparison',()=>{
- assert.deepEqual(sets.filter(s=>baselineFor(s,catalog)).map(s=>s.number),[2,10,11,12,13,30,32,33]);
+ assert.deepEqual(sets.filter(s=>s.number<=258&&baselineFor(s,catalog)).map(s=>s.number),[2,10,11,12,13,30,32,33]);
+ for(const s of sets.filter(s=>s.number>258&&s.replacement)){const parent=sets.find(p=>p.name===s.branch_of);assert.deepEqual(s.replacement,parent.replacement);assert(baselineFor(s,catalog));}
  const byNumber=n=>sets.find(s=>s.number===n);
  assert.equal(byNumber(13).replacement.slot,'mica/walk:down');assert.equal(byNumber(12).replacement.slot,'mica/attack:up');
  assert.equal(byNumber(11).replacement.phase,'recovery');assert.equal(byNumber(30).replacement.slot,'vale/walk:right');
